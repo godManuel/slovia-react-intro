@@ -1,7 +1,7 @@
-import Navbar from "./Navbar";
-import Home from "./Home";
-import Products from "./Products";
-import { useState } from "react";
+import Navbar from "./components/Navbar";
+import Home from "./components/Home";
+import Products from "./components/Products";
+import Movies from "./components/Movies";
 import { Routes, Route } from "react-router-dom";
 
 function App() {
@@ -11,6 +11,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products />} />
+        <Route path="/movies" element={<Movies />} />
       </Routes>
     </>
   );

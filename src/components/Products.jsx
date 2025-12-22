@@ -1,5 +1,5 @@
 import Card from "./Card";
-import reactLogo from "./assets/react.svg";
+import reactLogo from "../assets/react.svg";
 import Alert from "./Alert";
 import { useState } from "react";
 
